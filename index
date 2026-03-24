@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankle Rehab Checklist</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 16px;
+    background: #f7f7f7;
+    color: #222;
+  }
+  h1, h2 {
+    margin-top: 24px;
+  }
+  .card {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  label {
+    display: block;
+    padding: 6px 0;
+  }
+  input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.2);
+  }
+  a {
+    color: #007aff;
+    text-decoration: none;
+  }
+  .small {
+    font-size: 0.9em;
+    color: #666;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>🦶 Ankle Rehab</h1>
+<p class="small">30–45 min daily</p>
+
+<div class="card">
+  <h2>🔁 Today</h2>
+  <label><input type="checkbox"> Calf raises (3–4 sets)</label>
+  <label><input type="checkbox"> Band ankle work</label>
+  <label><input type="checkbox"> Single-leg balance (1 min each)</label>
+  <label><input type="checkbox"> Hops / hop-to-stick</label>
+</div>
+
+<div class="card">
+  <h2>🟢 Phase 1 (Weeks 1–3)</h2>
+  <label><input type="checkbox"> Band ankle (3×15)</label>
+  <a href="https://www.procaremedcenter.com/feet-ankle-rehab-video-library/" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Calf raises (3×12)</label>
+  <a href="https://www.footsystems.com.au/post/2018/10/01/youtube-exercises" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Balance (3×30–45s)</label>
+
+  <label><input type="checkbox"> Knee-to-wall mobility</label>
+</div>
+
+<div class="card">
+  <h2>🟡 Phase 2 (Weeks 4–8)</h2>
+  <label><input type="checkbox"> Single-leg calf raises (4×10)</label>
+  <a href="https://physiorehab.com/videos-rehab-exercises-calf-achilles-ankle" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Star excursion</label>
+  <a href="https://vancityphysio.com/blogs/news/ankle-strengthening-exercises-for-stability" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Unstable balance</label>
+
+  <label><input type="checkbox"> Hop → stick (3×6)</label>
+  <a href="https://www.sportsrehab.app/calf/calf-strain-exercises" target="_blank">Video</a>
+</div>
+
+<div class="card">
+  <h2>🔴 Phase 3 (Weeks 9–12)</h2>
+  <label><input type="checkbox"> Weighted calf raises (4×6–8)</label>
+
+  <label><input type="checkbox"> Step-downs (3×8)</label>
+  <a href="https://physiorehab.com/videos-rehab-exercises-calf-achilles-ankle" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Hopping drills</label>
+  <a href="https://www.sportsrehab.app/calf/calf-strain-exercises" target="_blank">Video</a>
+
+  <label><input type="checkbox"> Perturbation balance</label>
+  <a href="https://physiorehab.com/exercise-library-calf-ankle-foot" target="_blank">Video</a>
+</div>
+
+<div class="card">
+  <h2>⚡ Daily Minimum</h2>
+  <label><input type="checkbox"> 20 calf raises</label>
+  <label><input type="checkbox"> 1 min balance each side</label>
+  <label><input type="checkbox"> 10 hops</label>
+</div>
+
+<div class="card">
+  <h2>📊 Rules</h2>
+  <label><input type="checkbox"> Pain ≤ 3/10</label>
+  <label><input type="checkbox"> Worse next day → reduce</label>
+  <label><input type="checkbox"> Progress when easy</label>
+</div>
+
+<div class="card">
+  <h2>✅ Done Today?</h2>
+  <label><input type="checkbox"> Yes</label>
+  <label><input type="checkbox"> Partial</label>
+  <label><input type="checkbox"> Missed</label>
+</div>
+
+</body>
+</html>
